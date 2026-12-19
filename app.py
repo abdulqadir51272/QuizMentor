@@ -32,7 +32,7 @@ st.set_page_config(page_title="QuizMentor", page_icon="🎓", layout="centered")
 # ------------------------------------------------------------------ config
 MODELS = {
     "Llama 3.3 70B (best quality)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fastest)": "llama-3.1-8b-instant",
+    "Llama 3.1 8B (fastest)": "openai/gpt-oss-120b",
 }
 LANGUAGES = [
     "English", "Urdu", "Hindi", "Arabic", "Bengali",
